@@ -24,7 +24,7 @@ Hello, I'm Era 👋<br>🔭 Software Engineering Graduate sharing about my journ
 ![React Native](https://img.shields.io/badge/react_native-20232A?style=plastic&logo=react&logoColor=61DAFB)
 ![Sanity](https://img.shields.io/badge/sanity.io-F03E2F?style=plastic&logo=sanity&logoColor=white)
 ## 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=abrinera&theme=synthwave&hide_border=false&include_all_commits=true&count_private=true&card_width=400)
+
 ![](https://nirzak-streak-stats.vercel.app/?user=abrinera&theme=synthwave&hide_border=false&card_width=400)<br/>
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=abrinera&theme=synthwave&hide_border=false&include_all_commits=true&count_private=true&layout=compact&size_weight=0&count_weight=1&card_width=825)
 
